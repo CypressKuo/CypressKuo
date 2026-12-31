@@ -1,0 +1,28 @@
+# Hi, I'm CypressKuo
+
+Independent developer building clean, open-source, privacy-first browser extensions and apps.
+
+獨立開發者，專注打造簡潔、開源且重視隱私的瀏覽器擴充功能與應用程式。
+
+---
+
+## Featured Projects 精選專案
+
+- **[WikiCraft](https://github.com/CypressKuo/wikicraft)** — A Notion & Craft-inspired reading theme for Wikipedia (Chrome & Safari on macOS, iOS, iPadOS).
+  - 維基百科現代極簡閱讀主題，支援淺色、深色與暖紙模式。
+- **[HanCraft（漢匠）](https://github.com/CypressKuo/hancraft)** — Offline Simplified & Traditional Chinese web converter for Safari (macOS, iOS, iPadOS).
+  - 簡繁體中文網頁即時轉換工具，支援台灣慣用詞彙、智慧略過日韓網頁、網域規則與自訂字詞庫。
+- **[Kaimori（買物記憶）](https://github.com/CypressKuo/kaimori-support)** — Public support page, issue tracker, and privacy policy.
+
+---
+
+## Support & Verification 贊助與驗證資訊
+
+All projects listed above are free to use without mandatory payment. Voluntary sponsorships help support ongoing maintenance and updates (purely digital support, no physical goods shipped).
+
+以上工具皆可免費完整使用；自願性小額贊助將用於支持軟體維護與更新，無實體商品寄送。
+
+- **International / 海外贊助**：[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20on%20Ko--fi-FF5E5B?style=flat-square&logo=kofi&logoColor=white)](https://ko-fi.com/cypresskuo)
+- **Taiwan / 台灣贊助（歐付寶）**：審核開通中（歐付寶會員編號：`2527245`）
+
+> 歐付寶審核驗證資訊：歐付寶會員編號 **2527245**
