@@ -13,6 +13,8 @@ Independent developer building clean, open-source, privacy-first browser extensi
 - **[HanCraft（漢匠）](https://github.com/CypressKuo/hancraft)** — Offline Simplified & Traditional Chinese web converter for Safari (macOS, iOS, iPadOS).
   - 簡繁體中文網頁即時轉換工具，支援台灣慣用詞彙、智慧略過日韓網頁、網域規則與自訂字詞庫。
 - **[Kaimori（買物記憶）](https://github.com/CypressKuo/kaimori-support)** — Public support page, issue tracker, and privacy policy.
+- **[reviewgate](https://github.com/CypressKuo/reviewgate)** — Deterministic, zero-LLM anti-divergence review gate CLI in Rust with `tree-sitter` AST checks (iOS, Android, TS/JS, Python, Rust).
+  - 給 AI coding agent 用的本機審查閘門 CLI：diff hash 去重、硬性輪數上限、範圍三分類與 `tree-sitter` 捷徑／assertion 減少偵測，附可攜式 `SKILL.md`。
 
 ---
 
