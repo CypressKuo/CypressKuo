@@ -25,6 +25,6 @@ All projects listed above are free to use without mandatory payment. Voluntary s
 以上工具皆可免費完整使用；自願性小額贊助將用於支持軟體維護與更新，無實體商品寄送。
 
 - **International / 海外贊助**：[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20on%20Ko--fi-FF5E5B?style=flat-square&logo=kofi&logoColor=white)](https://ko-fi.com/cypresskuo)
-- **Taiwan / 台灣贊助（歐付寶）**：審核開通中（歐付寶會員編號：`2527245`）
+- **Taiwan / 台灣贊助**：[![透過歐付寶贊助](https://img.shields.io/badge/%E6%AD%90%E4%BB%98%E5%AF%B6-%E5%8F%B0%E7%81%A3%E8%B4%8A%E5%8A%A9%20(TWD)-00A651?style=flat-square)](https://payment.opay.tw/Broadcaster/Donate/DD53BD0D7CAEF85B9FA1E7F52004C359)
 
-> 歐付寶審核驗證資訊：歐付寶會員編號 **2527245**
+> 歐付寶會員編號：**2527245**
