@@ -18,7 +18,7 @@ Independent developer building clean, open-source, privacy-first browser extensi
 
 ---
 
-## Support & Verification 贊助與驗證資訊
+## Support 贊助支持
 
 All projects listed above are free to use without mandatory payment. Voluntary sponsorships help support ongoing maintenance and updates (purely digital support, no physical goods shipped).
 
