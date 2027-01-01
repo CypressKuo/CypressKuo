@@ -10,7 +10,7 @@ Independent developer building clean, open-source, privacy-first browser extensi
 
 - **[WikiCraft](https://github.com/CypressKuo/wikicraft)** — A Notion & Craft-inspired reading theme for Wikipedia (Chrome & Safari on macOS, iOS, iPadOS).
   - 維基百科現代極簡閱讀主題，支援淺色、深色與暖紙模式。
-- **[HanCraft（漢匠）](https://github.com/CypressKuo/hancraft)** — Offline Simplified & Traditional Chinese web converter for Safari (macOS, iOS, iPadOS).
+- **[HanCraft（漢匠）](https://github.com/CypressKuo/hancraft)** ([App Store](https://apps.apple.com/app/id6853497230)) — Offline Simplified & Traditional Chinese web converter for Safari (iOS & iPadOS live; macOS in review).
   - 簡繁體中文網頁即時轉換工具，支援台灣慣用詞彙、智慧略過日韓網頁、網域規則與自訂字詞庫。
 - **[Kaimori（買物記憶）](https://github.com/CypressKuo/kaimori-support)** — Public support page, issue tracker, and privacy policy.
 - **[reviewgate](https://github.com/CypressKuo/reviewgate)** — Deterministic, zero-LLM anti-divergence review gate CLI in Rust with `tree-sitter` AST checks (iOS, Android, TS/JS, Python, Rust).
